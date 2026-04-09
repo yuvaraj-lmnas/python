@@ -6,8 +6,4 @@ for i in array:
 count=len(array)-len(array2)
 for j in range(count):
     array2.append(0)
-    # elif i==0:
-    #     array2.append(i)
-    # else:
-    #     array2.append(i)
 print(array2)

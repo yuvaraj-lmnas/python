@@ -10,14 +10,14 @@ for num in range(min,max+1):
     else:
         print(num, end=" ")
 
-n=int(input())
+# n=int(input())
 
-if n <=1:
-    print("not prime")
+# if n <=1:
+#     print("not prime")
 
-    for i in range(2,int(n**0.5)+1):
-        if n % i ==0:
-            print("not prime")
-else:
-    print("prime")
+#     for i in range(2,int(n**0.5)+1):
+#         if n % i ==0:
+#             print("not prime")
+# else:
+#     print("prime")
 
